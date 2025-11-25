@@ -1,0 +1,18 @@
+body{font-family: sans-serif; background-color: yellow; font-size: 14px;}
+h1{color: blue;}
+a{text-decoration: none;}
+label{ color:maroon; display:block; padding:5px }
+
+.itemsmenu{padding: 3px 0px;
+border-bottom: 1px solid #778;
+font:bold 16px verdana, sans-serif;}
+
+.itemsmenu li {list-style: none;display: inline; margin-left:10px; }
+
+.itemsmenu li a{ padding:3px 1em;
+border:1px solid#778; border-bottom:none;
+background:#DDE; text-decoration:none; }
+
+.itemsmenu li a.link {color:#448;}
+.itemsmenu li a.hover {color: #000;background: #AAE;border-color: #227;}
+.itemsmenu li a.a#actual {background: #AAE;}
